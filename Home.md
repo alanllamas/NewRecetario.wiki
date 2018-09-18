@@ -1,4 +1,4 @@
-##Recetario
+## Recetario
 
 Aplicación para crear y manejar recetas con su costo y precio.
 
